@@ -2,7 +2,7 @@
 > **UU** **T**yping **P**racticer —— UU打字练习器<br>
 
 UUTP用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
-**作者**——***QuartzQuincy2019***<br>
+**作者**——***QuartzQuincy2019 "Quincy K."***<br>
 **创建日期**——***Aug. 2nd, 2023***
 
 *** 
