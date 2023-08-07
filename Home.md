@@ -1,10 +1,28 @@
-欢迎来到 UUTP Wiki！
+# 欢迎来到 UUTP Wiki！
+> **UU** **T**yping **P**racticer —— UU打字练习器<br>
+
+UUTP用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
+**作者**——***QuartzQuincy2019***<br>
+**创建日期**——***Aug. 2nd, 2023***
 
 *** 
+## 使用方法
+将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
-将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。<br>
-所有`.css`文件都在`.\css`目录下；<br>
-所有`.js`文件都在`.\js`目录下；<br>
-`.ini`文件对功能没有任何影响，仅更改文件夹图标，可以随意删除。<br>
-了解快捷键有关内容，请跳转：***[Wiki: 功能键页面](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E5%8A%9F%E8%83%BD%E9%94%AE)***<br>
-了解任务文本有关内容，请跳转：***[Wiki: 任务文本页面](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E4%BB%BB%E5%8A%A1%E6%96%87%E6%9C%AC)***
+## 跳转
+- 了解快捷键（功能键）有关内容，请跳转：[***功能键页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E5%8A%9F%E8%83%BD%E9%94%AE)
+- 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E4%BB%BB%E5%8A%A1%E6%96%87%E6%9C%AC)
+- 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E8%BE%93%E5%85%A5%E6%A8%A1%E5%BC%8F)
+
+## 源代码结构
+`UU.html`为主文件。<br>
+所有`.css`文件都在`.\css`目录下。<br>
+所有`.js`文件都在`.\js`目录下。<br>
+所有`.ini`文件对功能没有任何影响，仅更改文件夹图标，可以随意删除。
+### CSS文件结构
+`uu-<number>.css`为皮肤文件，`<number>`对应皮肤ID。<br>
+`general.css`为皮肤文件，描述所有元素的布局。
+### JS文件结构
+`database.js`含有输入模式、写入元素、刷新文本、速度计算、打字按键和按键映射数组等数据。<br>
+`core.js`含有所有元素的变量、计时器、从原型继承的特殊方法和基本方法。<br>
+`tasks.js`含有任务文本，具体参见：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E4%BB%BB%E5%8A%A1%E6%96%87%E6%9C%AC)
