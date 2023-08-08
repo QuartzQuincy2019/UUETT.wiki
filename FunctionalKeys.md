@@ -1,8 +1,15 @@
 # 功能键
-文件`.\js\typing.js`的`var typing = document.addEventListener('keydown', function (event));`处记录了部分功能的快捷按键。<br>
-**`F1`**: `clearInputText();` *清除已输入的内容，并重新计时。*<br>
-**`F10`**: `moveSkin();` *切换皮肤。*<br>
-**`F12`**: `timer.toggle();` *暂停或开始计时。*<br>
-**`Control`**: `launchTask(articles);` *开始一个新的打字任务。*<br>
-**`Alt`**: `timer.restart();` *重新计时。*<br>
-**`Tab`**: `inputModeSwitch();` *切换输入模式。*<br>
+文件`.\js\dv.js`的变量记录了相应快捷键，用户可以通过修改其值来修改快捷功能键。<br>
+
+***
+
+_`功能键变量名`/`默认值`：功能介绍_<br>
+* `__FK_LAUNCH_TASK`/`Control`：刷新任务
+* `__FK_MODE_SWITCH`/`Tab`：切换输入模式
+* `__FK_TIMER_RESTART`/`Alt`：计时器重新计时
+* `__FK_CLEAR`/`Clear`：清除已输入内容并重新计时
+* `__FK_MOVE_SKIN`/`F10`：切换皮肤
+* `__FK_TIMER_TOGGLE`/`F12`：暂停/开始计时和输入
+* `__FK_DEFAULT_FONT_SIZE`/`F9`：输入区域恢复默认字号
+* `__FK_INCREASE_FONT_SIZE`/`PageUp`：输入区域增大字号
+* `__FK_DECREASE_FONT_SIZE`/`PageDown`：输入区域减小字号
