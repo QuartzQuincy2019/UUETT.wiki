@@ -13,6 +13,7 @@ UUTP用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 - 了解快捷键（功能键）有关内容，请跳转：[***功能键页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E5%8A%9F%E8%83%BD%E9%94%AE)
 - 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E4%BB%BB%E5%8A%A1%E6%96%87%E6%9C%AC)
 - 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E8%BE%93%E5%85%A5%E6%A8%A1%E5%BC%8F)
+- 了解皮肤系统，请跳转：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E7%9A%AE%E8%82%A4)
 
 ## 源代码结构
 `UU.html`为主文件。<br>
@@ -21,7 +22,7 @@ UUTP用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 所有`.ini`文件对功能没有任何影响，仅更改文件夹图标，可以随意删除。
 ### CSS文件结构
 `uu-<number>.css`为皮肤文件，`<number>`对应皮肤ID。<br>
-`general.css`为皮肤文件，描述所有元素的布局。
+`general.css`为布局文件，描述所有元素的布局。
 ### JS文件结构
 `dv.js`含有版本号、用户可以修改和自定义的变量。<br>
 `core.js`含有所有元素的变量、计时器、从原型继承的特殊方法和输入模式方法。<br>
