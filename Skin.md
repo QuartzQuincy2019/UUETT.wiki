@@ -1,3 +1,4 @@
+# 皮肤系统
 `.\js\skin.js`中定义了所有有关皮肤的函数。<br>
 `.\css\uu-<number>.css`是对应皮肤ID为`<number>`的皮肤CSS文件。
 ## 皮肤数组
