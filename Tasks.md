@@ -1,3 +1,4 @@
+# 任务文本
 文件`.\js\tasks.js`定义了所有可供练习的文本，其中数组变量`articles`在文件`.\js\typing.js`中的函数`launchTask()`的实参传入。
 
 ## 一、任务文本撰写规则
