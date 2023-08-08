@@ -27,7 +27,7 @@ UUTP用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 `dv.js`含有版本号、用户可以修改和自定义的变量。<br>
 `core.js`含有所有元素的变量、计时器、从原型继承的特殊方法和输入模式方法。<br>
 `database.js`含有按键映射数组等数据。<br>
-`skin.js`含有皮肤方法。<br>
+`skin.js`含有皮肤方法。具体参见：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E7%9A%AE%E8%82%A4)<br>
 `display.js`含有刷新页面文本、速度计算等方法。<br>
 `typing.js`含有打字和功能键方法。<br>
 `tasks.js`含有任务文本，具体参见：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/%E4%BB%BB%E5%8A%A1%E6%96%87%E6%9C%AC)
