@@ -11,6 +11,7 @@
 `skin.js`中的数组变量`skinPath`，数组索引为`0`的元素是`null`。<br>
 数组索引为`n`的元素为对应皮肤ID的皮肤文件路径。
 ## 皮肤切换
+**默认情况下，按`F10`或点击对应按钮来切换皮肤。**<br>
 `core.js`获取了决定页面皮肤的标签`<link>`，即`UU.html`中的`<link id="SKINLINK" rel="stylesheet" type="text/css" href=".\css\uu-1.css" />`。`core.js`将它命名为`SKINLINK`。<br>
 **皮肤切换的根本工作原理：通过设置`SKINLINK`的`href`属性来链接不同的外部CSS文件。**<br>该原理在`skin.js`中的`changeSkin()`的定义中体现。<br>
 点击按钮运行的是`skin.js`中的`moveSkin()`函数，该函数将当前皮肤ID加1，对应到`skinPath`的一个皮肤路径，再利用`changeSkin(id)`实现“切换到下一个皮肤”的功能。若当前皮肤ID已经是最大值，则切换到ID为1的皮肤。
