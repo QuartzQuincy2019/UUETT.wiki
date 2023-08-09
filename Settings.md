@@ -18,3 +18,4 @@
 * `__DEFAULT_FONT_TYPING`/`"Consolas"`：打字区域显示字体，**强烈建议使用等宽无衬线字体**。
 * `__DEFAULT_FONT_OTHER`/`'Times New Roman'`：其他区域显示字体。
 ### 功能键（快捷键）设置
+详见：[_**Wiki：功能键页面**_](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/FunctionalKeys#%E5%8A%9F%E8%83%BD%E9%94%AE)
