@@ -1,15 +1,15 @@
 # 任务文本
 **主文件：`tasks.js`**
 
-文件`.\js\tasks.js`定义了所有可供练习的文本，其中数组变量`articles`作为文件`.\js\typing.js`中的函数`launchTask()`的**唯一可用**实参传入。
+文件`.\js\tasks.js`定义了所有可供练习的文本，`v6.2.0`更新之后，用户可以随意定义文章组了。<br>
 
 ## 一、任务文本撰写规则
 ### 1. 任务文本格式规则
 1. 一对引号`""`内的所有内容视为1个任务文本。
 1. 除了最后一个任务文本外，其他的文本在包裹它的引号`""`的最后附加一个英文逗号`,`。这个英文逗号作为文本之间的分隔。
 
-在`.\js\tasks.js`的`articles`中，应该有这样的格式：<br>
-`var articles = ["paragraph1", "paragraph2", "paragraph3"];`<br>
+在`.\js\tasks.js`的文章数组中，应该有这样的格式：<br>
+`var articlesName = ["paragraph1", "paragraph2", "paragraph3"];`<br>
 其中逗号之间可以换行。
 
 ### 2. 任务文本转义规则
@@ -35,7 +35,37 @@
 ### 3. 任务文本长度规则
 1. 单个任务文本的长度不宜超过800个字母，否则可能会导致任务文本**加载时间过长**。
 
-## 二、任务功能使用方法及注意事项
+## 二、文章组功能使用方法（版本大于等于`v6.2.0`）
+文件`.\js\dv.js`的文章组集（变量类型也是数组）`__ARTICLE_GROUPS`中定义了用户选择加入练习页面的的文章数组。<br>
+文件`dv.js`中的`__DEFAULT_AG_NUMBER`定义了用户选择本次加入抽查练习的文章组在`__ARTICLE_GROUPS`中的**索引**。<br>
+**举个例子**：<br>
+
+> `tasks.js`中有：<br> 
+`var articleGroup1 = ["para1", "para2", "para3"];`<br>
+`var articleGroup2 = ["para4", "para5", "para6"];`<br>
+`var articleGroup3 = ["para5", "para6", "para7"];`<br>
+`dv.js`中有：<br>
+`var __ARTICLE_GROUPS = [articleGroup1, articleGroup3];`<br>
+
+### 1.选定随机模式
+**请特别注意，`__DEFAULT_AG_NUMBER`指向了`__ARTICLE_GROUPS`的数组索引，索引是从`0`开始的。**<br>
+**所以要想选择`__ARTICLE_GROUPS`中的第`1`个文章组`articleGroup1`，请将`__DEFAULT_AG_NUMBER`的值设置为`0`。**<br>
+**要想选择`__ARTICLE_GROUPS`中的第`2`个文章组`articleGroup3`，请将`__DEFAULT_AG_NUMBER`的值设置为`1`。**<br>
+**以此类推。**<br>
+如果`dv.js`中设置如下：
+> `var __DEFAULT_AG_NUMBER = 1;`<br>
+
+保存后，每刷新一次任务，程序将在 **`articleGroup3`** 中随机抽取一个任务文本给用户练习。<br>
+除非用户手动将`__DEFAULT_AG_NUMBER`的值改变，程序**绝对不会挑选另一个文章组**（`__ARTICLE_GROUPS`中只有一个文章组的情况除外，但至少在这个例子中不是）。
+### 2.全局随机模式
+如果`dv.js`中设置如下：
+> `var __DEFAULT_AG_NUMBER = -1;`<br>
+或者`__DEFAULT_AG_NUMBER`的值为`undefined`、`NaN`、大于`__ARTICLE_GROUPS`最大索引值的数（在这里为`1`）或一切负数，效果都相同。<br>
+
+保存后，每刷新一次任务，程序将在 **`__ARTICLE_GROUPS`** 中**先随机抽取一个文章组，再在抽取到的文章组中，随机抽取其中一个任务文本**给用户练习。<br>
+除非用户手动将`__DEFAULT_AG_NUMBER`的值改变，程序**绝对不会始终挑选同一个文章组**（`__ARTICLE_GROUPS`中只有一个文章组的情况除外，但至少在这个例子中不是）。
+
+## 三、任务功能使用方法及注意事项
 
 1. **在默认情况下按`Control`键或点击对应按钮即可刷新任务，具体方法请参照页面内指引。**
 1. 刷新任务之后**计时器**同时开始计时，开始计算**打字速度**。
