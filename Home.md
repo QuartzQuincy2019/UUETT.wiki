@@ -15,6 +15,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 - 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/InputMode)
 - 了解皮肤系统，请跳转：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Skin)
 - 了解望远镜，请跳转：[***望远镜页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Telescope)
+- 了解用户自定义内容，请跳转：[***设置页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Settings)
 
 ## 源代码结构
 `UU.html`为主文件。<br>
@@ -25,7 +26,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 `uu-<number>.css`为皮肤文件，`<number>`对应皮肤ID。<br>
 `general.css`为布局文件，描述所有元素的布局。
 ### JS文件结构
-`dv.js`含有版本号、用户可以修改和自定义的变量。<br>
+`dv.js`含有版本号、用户可以修改和自定义的变量，具体参见：[***设置页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Settings)<br>
 `core.js`含有所有元素的变量、计时器、从原型继承的特殊方法和输入模式方法。<br>
 `database.js`含有按键映射数组等数据。<br>
 `skin.js`含有皮肤方法。具体参见：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Skin)<br>
