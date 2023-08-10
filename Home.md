@@ -9,6 +9,20 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 ## 使用方法
 将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
+## 页面`v7.0.0`
+![ `**v7.0.0**` ](https://github.com/QuartzQuincy2019/UUTT_HJ105/assets/79129150/864095ff-a523-4b34-8bff-caa235ad079a)
+
+左上角：标题、版本、文章信息显示区域<br>
+正上方：计时器、打字速度<br>
+右上角：按键计数器<br>
+中间：打字区域<br>
+左下部：打字记录列表(TRL)<br>
+左下角：按键提示<br>
+正下方：[望远镜](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Telescope)、打字进度<br>
+右下角：作者、计时器状态<br>
+右下部：按钮区域
+
+
 ## 跳转
 - 了解快捷键（功能键）有关内容，请跳转：[***功能键页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/FunctionalKeys)
 - 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Tasks)
@@ -19,6 +33,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 
 ## 源代码结构
 `UU.html`为主文件。<br>
+
 所有`.css`文件都在`.\css`目录下。<br>
 所有`.js`文件都在`.\js`目录下。<br>
 所有`.ini`文件对功能没有任何影响，仅更改文件夹图标，可以随意删除。
