@@ -14,3 +14,4 @@ _`功能键变量名`/`默认值`：功能介绍_<br>
 * `__FK_INCREASE_FONT_SIZE`/`PageUp`：输入区域增大字号
 * `__FK_DECREASE_FONT_SIZE`/`PageDown`：输入区域减小字号
 * `__FK_TRL_SWITCH`/`F7`：显示/隐藏打字记录表
+* `__FK_BA_SWITCH`/`F6`：显示/隐藏按钮区域
