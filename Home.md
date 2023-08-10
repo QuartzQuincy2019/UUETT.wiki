@@ -9,13 +9,14 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 ## 使用方法
 将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
-## 页面`v7.0.0`
-![ `**v7.0.0**` ](https://github.com/QuartzQuincy2019/UUTT_HJ105/assets/79129150/864095ff-a523-4b34-8bff-caa235ad079a)
+## 页面剪影`v7.3.0`
+
+![v7.3.0页面剪影](https://github.com/QuartzQuincy2019/UUTT_HJ105/assets/79129150/016615e5-9f33-45e6-8235-b16b1227e160)
 
 左上角：标题、版本、文章信息显示区域<br>
 正上方：计时器、打字速度<br>
-右上角：按键计数器<br>
-中间：打字区域<br>
+右上角：按键计数器、字体大小显示器<br>
+中间：打字区域<br><br>
 左下部：打字记录列表(TRL)<br>
 左下角：按键提示<br>
 正下方：[望远镜](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Telescope)、打字进度<br>
