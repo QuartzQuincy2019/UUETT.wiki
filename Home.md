@@ -26,6 +26,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 
 
 ## 跳转
+- 返回本仓库[***主页***](https://github.com/QuartzQuincy2019/UUTT_HJ105)
 - 了解快捷键（功能键）有关内容，请跳转：[***功能键页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/FunctionalKeys)
 - 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Tasks)
 - 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/InputMode)
