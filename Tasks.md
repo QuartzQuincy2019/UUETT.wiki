@@ -5,12 +5,12 @@
 
 ## 一、任务文本撰写规则
 ### 1. 任务文本格式规则
-** `v7.6.0` 之后，任务文本的规定格式遵循JavaScript中的对象声明格式。 **<br>
+**`v7.6.0` 之后，任务文本的规定格式遵循JavaScript中的对象声明格式。**<br>
 > 节选自`tasks.js`<br>
 > 格式：<br>
 > 一个大括号内表示一个文章组，<br>
-> 每个文章组包括文章组名(articleGroupName)和任务文本数组(articlesArray)<br>
-> 两者缺一不可。<br>
+> 每个文章组包括**文章组名**(articleGroupName)和**任务文本数组**(articlesArray)<br>
+> **两者缺一不可**。<br>
 > `var __task_ArticleGroups = [ `<br>
 > ` {`<br>
 > `     articleGroupName:"Your Name",`<br>
@@ -63,6 +63,7 @@ _**请务必注意：本功能的实现必将导致任务文本识别过程耗�
 
 ## 二、文章组功能使用方法
 功能增加时间：2023年8月9日 `v6.2.0` <br>
+功能改进时间：2023年8月13日 `v7.6.0` <br>
 文件`.\js\dv.js`的文章组集（变量类型也是数组）`__ARTICLE_GROUPS`中定义了用户选择加入练习页面的的文章数组。<br>
 文件`dv.js`中的`__DEFAULT_AG_NUMBER`定义了用户选择本次加入抽查练习的文章组在`__ARTICLE_GROUPS`中的**索引**。<br>
 **举个例子**：<br>
