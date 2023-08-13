@@ -5,13 +5,32 @@
 
 ## 一、任务文本撰写规则
 ### 1. 任务文本格式规则
-1. 一对引号`""`内的所有内容视为1个任务文本。
-1. 在同一个文章组内，**允许**重复任务文本，尽管这是无意义的。
-1. 除了最后一个任务文本外，其他的文本在包裹它的引号`""`的最后附加一个英文逗号`,`。这个英文逗号作为文本之间的分隔。
-
-在`.\js\tasks.js`的文章数组中，应该有这样的格式：<br>
-`var articlesName = ["paragraph1", "paragraph2", "paragraph3"];`<br>
-其中逗号之间可以换行。
+** `v7.6.0` 之后，任务文本的规定格式遵循JavaScript中的对象声明格式。 **<br>
+> 节选自`tasks.js`<br>
+> 格式：<br>
+> 一个大括号内表示一个文章组，<br>
+> 每个文章组包括文章组名(articleGroupName)和任务文本数组(articlesArray)<br>
+> 两者缺一不可。<br>
+> `var __task_ArticleGroups = [ `<br>
+> ` {`<br>
+> `     articleGroupName:"Your Name",`<br>
+> `     articlesArray: ["para1", "para2", "para3"]`<br>
+> ` },`<br>
+> ` { `<br>
+> `     articleGroupName:"His Name",`<br>
+> `     articlesArray: ["para4", "para5", "para6"]`<br>
+> ` },`<br>
+> ` { `<br>
+> `     articleGroupName:"Her Name",`<br>
+> `     articlesArray: ["para7", "para8", "para9"]`<br>
+> ` }]; `<br>
+> 大体是这样的：<br>
+> `var __task_ArticleGroups = [{...}, {...}, {...}, ... , {...}];`<br>
+> 每一个文章组有：<br>
+> `{`<br>
+> `   articleGroupName: "...",`<br>
+> `   articlesArray: ["...", "...", "...", "..."]`<br>
+> `}`<br>
 
 ### 2. 任务文本转义规则
 **一切转义规则都在`.\js\database.js`的数组`CHARACTER`中明确规定**<br>
@@ -49,21 +68,22 @@ _**请务必注意：本功能的实现必将导致任务文本识别过程耗�
 **举个例子**：<br>
 
 > `tasks.js`中有：<br> 
-`var articleGroup1 = ["para1", "para2", "para3"];`<br>
-`var articleGroup2 = ["para4", "para5", "para6"];`<br>
-`var articleGroup3 = ["para7", "para8", "para9"];`<br>
+`var __task_ArticleGroups = `<br>
+`[{articleGroupName: "第一选集", articlesArray: ["para1", "para2", "para3"];},`<br>
+`{articleGroupName: "第二选集", articlesArray: ["para4", "para5", "para6"];},`<br>
+`{articleGroupName: "第三选集", articlesArray: ["para7", "para8", "para9"];}]`<br>
 `dv.js`中有：<br>
-`var __ARTICLE_GROUPS = [articleGroup1, articleGroup3];`<br>
+`var __ARTICLE_GROUPS = ["第一选集", "第三选集"];`<br>
 
 ### 1.选定随机模式
 **请特别注意，`__DEFAULT_AG_NUMBER`指向了`__ARTICLE_GROUPS`的数组索引，索引是从`0`开始的。**<br>
-**所以要想选择`__ARTICLE_GROUPS`中的第`1`个文章组`articleGroup1`，请将`__DEFAULT_AG_NUMBER`的值设置为`0`。**<br>
-**要想选择`__ARTICLE_GROUPS`中的第`2`个文章组`articleGroup3`，请将`__DEFAULT_AG_NUMBER`的值设置为`1`。**<br>
+**所以要想选择`__ARTICLE_GROUPS`中的第`1`个文章组`"第一选集"`，请将`__DEFAULT_AG_NUMBER`的值设置为`0`。**<br>
+**要想选择`__ARTICLE_GROUPS`中的第`2`个文章组`"第三选集"`，请将`__DEFAULT_AG_NUMBER`的值设置为`1`。**<br>
 **以此类推。**<br>
 如果`dv.js`中设置如下：
 > `var __DEFAULT_AG_NUMBER = 1;`<br>
 
-保存后，每刷新一次任务，程序将在 **`articleGroup3`** 中随机抽取一个任务文本给用户练习。<br>
+保存后，每刷新一次任务，程序将在 **`"第三选集"`** 中随机抽取一个任务文本给用户练习。<br>
 除非用户手动将`__DEFAULT_AG_NUMBER`的值改变，程序**绝对不会挑选另一个文章组**（`__ARTICLE_GROUPS`中只有一个文章组的情况除外，但至少在这个例子中不是）。
 ### 2.全局随机模式
 如果`dv.js`中设置如下：
@@ -72,8 +92,8 @@ _**请务必注意：本功能的实现必将导致任务文本识别过程耗�
 
 保存后，每刷新一次任务，程序将在 **`__ARTICLE_GROUPS`** 中**先随机抽取一个文章组，再在抽取到的文章组中，随机抽取其中一个任务文本**给用户练习。<br>
 > 比如：<br>
-程序先随机到了 **`articleGroup3`** 文章组，<br>
-然后，程序在 **`articleGroup3`** 文章组内随机到了 **`"para8"`** 任务文本，再将这个任务文本发送给页面的`displayElement`供用户参照练习。
+程序先随机到了 **`"第三选集"`** 文章组，<br>
+然后，程序在 **`"第三选集"`** 文章组内随机到了 **`"para8"`** 任务文本，再将这个任务文本发送给页面的`displayElement`供用户参照练习。
 
 
 除非用户手动将`__DEFAULT_AG_NUMBER`的值改变，程序**绝对不会始终挑选同一个文章组**（`__ARTICLE_GROUPS`中只有一个文章组的情况除外，但至少在这个例子中不是）。
