@@ -10,25 +10,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 前往本仓库[**发布页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/releases)，获取最新的源代码。<br>
 将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
-## 页面剪影`v7.4.0`
-
-![UUTT v7.4.0 页面剪影](https://github.com/QuartzQuincy2019/UUTT_HJ105/assets/79129150/05d97c0d-947d-470d-a22a-407ba7a45a36)
-
-左上角：**标题区域**：标题、版本、文章信息显示区域<br>
-正上方：**速度区域**：计时器、打字速度<br>
-右上角：**计数区域**：按键计数器、字体大小显示器<br>
-
-中间：**打字区域**/输入与显示区域(IO Area)<br><br>
-左下部：**列表区域**：打字记录列表(TRL)<br>
-左下角：**按键提示区域**：按键提示(Key Tip)<br>
-正下方：**望远镜区域**：[望远镜](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Telescope)、打字进度<br>
-右下角：**作者区域**：作者、计时器状态<br>
-右下部：**按钮区域**：按钮区域<br>
-
-绿色：输入了正确的字母<br>
-红色：输入了错误的字母<br>
-灰色：未输入的字母
-
+## 界面
 
 ## 跳转
 - 返回本仓库[***主页***](https://github.com/QuartzQuincy2019/UUTT_HJ105)
