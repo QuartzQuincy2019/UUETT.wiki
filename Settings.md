@@ -27,8 +27,8 @@
 * `__CURSOR_STRING`/`"▮"`：输入区域的默认光标，同时作为望远镜的光标。**强烈建议使用半角字符，若字符过宽可能会不可见（`.\css\general.css: 'overflow: hidden'`）**。
 * `__DEFAULT_IO_FONT_SIZE`/`40`：默认输入区域的字体大小，单位：px（像素）。
 * `__FONT_SIZE_ADJUSTMENT_RANGE`/`4`：调整字体大小的幅度，不宜超过6。单位：px（像素）。
-* `__DEFAULT_FONT_TYPING`/`"Consolas"`：打字区域显示字体，**强烈建议使用等宽字体，如`Consolas`、`Courier New`、`Monospace`等**。
-* `__DEFAULT_FONT_OTHER`/`'Times New Roman'`：其他区域显示字体。建议使用Times New Roman或宋体。_“不要使用`Wingding`”_
+* `__DEFAULT_FONT_TYPING`/`"Consolas, '华文中宋'"`：打字区域显示字体，**强烈建议使用等宽字体，如`Consolas`、`Courier New`、`monospace`等**。
+* `__DEFAULT_FONT_OTHER`/`"'Times New Roman', '华文中宋', '宋体'"`：其他区域显示字体。_“不要使用`Wingding`”_
 ### 功能键（快捷键）设置
 详见：[_**Wiki：功能键页面**_](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/FunctionalKeys#%E5%8A%9F%E8%83%BD%E9%94%AE)
 ### 文章组设置
