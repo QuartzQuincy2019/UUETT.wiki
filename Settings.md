@@ -3,6 +3,7 @@
 ## 首选项列表
 ### 一般全局设置
 * `_VERSION`：当前版本号。_只有贡献者对此有解释权。_
+* `__INTERFACE_LANGUAGE`：界面语言(`v7.5.0`)。设置为`"简体中文"`，即可将界面设置为简体中文。设置为`"English"`，即可将界面设置为英文。
 ### [望远镜](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Telescope)设置
 * `__IS_TELESCOPE_ALWAYS_DISPLAY`/`true`：是否始终显示望远镜。若为`true`，则始终显示望远镜；若为`false`，则仅当输入区域**部分或全部在视口以下**时，显示望远镜。
 * `__MAX_TELESCOPE_CHARACTER`/`15`：望远镜最多能显示的字符，控制望远镜的**宽度**，默认值为`15`。不宜超过**15**，否则会导致望远镜过宽。
@@ -27,7 +28,7 @@
 * `__DEFAULT_IO_FONT_SIZE`/`40`：默认输入区域的字体大小，单位：px（像素）。
 * `__FONT_SIZE_ADJUSTMENT_RANGE`/`4`：调整字体大小的幅度，不宜超过6。单位：px（像素）。
 * `__DEFAULT_FONT_TYPING`/`"Consolas"`：打字区域显示字体，**强烈建议使用等宽字体，如`Consolas`、`Courier New`、`Monospace`等**。
-* `__DEFAULT_FONT_OTHER`/`'Times New Roman'`：其他区域显示字体。_“不要使用`Wingding`”_
+* `__DEFAULT_FONT_OTHER`/`'Times New Roman'`：其他区域显示字体。建议使用Times New Roman或宋体。_“不要使用`Wingding`”_
 ### 功能键（快捷键）设置
 详见：[_**Wiki：功能键页面**_](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/FunctionalKeys#%E5%8A%9F%E8%83%BD%E9%94%AE)
 ### 文章组设置
