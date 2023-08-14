@@ -7,15 +7,15 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 
 *** 
 ## 使用方法
-前往本仓库[**发布页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/releases)，获取最新的源代码。<br>
-将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
+前往本仓库[**最新发布页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/releases/latest)，点击Assets、Source Code (Zip)，下载最新的源代码。<br>
+将源代码解压之后，用**电脑**浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
 ## 新手指南
 如果您是第一次使用UU英文打字练习器，建议参考[***新手指南***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/NewbieGuide)。
 
 ## 跳转
 - 返回本仓库[***主页***](https://github.com/QuartzQuincy2019/UUTT_HJ105)
-- 了解界面内容，请跳转[***界面页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Interface)
+- 了解界面内容，请跳转：[***界面页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Interface)
 - 了解快捷键（功能键）有关内容，请跳转：[***功能键页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/FunctionalKeys)
 - 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Tasks)
 - 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/InputMode)
