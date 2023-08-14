@@ -24,6 +24,7 @@
 * `MAX_SKIN_ID`：最大皮肤ID。
 * `FILE_HEADER`/`"uu"`：`.\css`目录下的皮肤文件的前部标识。
 * `__SKIN_HINTS`：切换皮肤按钮上显示的文本。
+* `__SKIN_NAMES`: 显示的皮肤名称。
 ### 打字区域设置
 * `__CURSOR_STRING`/`"▮"`：输入区域的默认光标，同时作为望远镜的光标。**强烈建议使用半角字符，若字符过宽可能会不可见（`.\css\general.css: 'overflow: hidden'`）**。
 * `__DEFAULT_IO_FONT_SIZE`/`40`：默认输入区域的字体大小，单位：px（像素）。（最小值为12像素）
