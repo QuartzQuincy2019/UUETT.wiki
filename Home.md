@@ -10,6 +10,9 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 前往本仓库[**发布页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/releases)，获取最新的源代码。<br>
 将源代码解压之后，用浏览器（**建议使用Microsoft Edge**）打开`UU.html`即可使用。
 
+## 新手指南
+如果您是第一次使用UU英文打字练习器，建议参考[***新手指南***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/NewbieGuide)。
+
 ## 跳转
 - 返回本仓库[***主页***](https://github.com/QuartzQuincy2019/UUTT_HJ105)
 - 了解界面内容，请跳转[***界面页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Interface)
