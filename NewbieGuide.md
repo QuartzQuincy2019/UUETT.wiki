@@ -64,4 +64,4 @@ UU英文打字练习器有两大**输入模式**：**任务模式**和**沙盒�
 恭喜您！成功入门使用UU英文打字练习器！接下来您可以进行更加高端的操作，比如**进行个性化定制**了！<br>
 [**点我返回Wiki主页**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki)<br>
 “个性化定制”指南（更改设置指南）：[**设置页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Settings)<br>
-任务文本编纂指南：[**任务文本页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Tasks
+任务文本编纂指南：[**任务文本页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Tasks)
