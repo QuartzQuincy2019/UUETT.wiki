@@ -22,6 +22,7 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 - 了解皮肤系统，请跳转：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Skin)
 - 了解望远镜，请跳转：[***望远镜页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Telescope)
 - 了解用户自定义内容，请跳转：[***设置页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Settings)
+- 了解本仓库历史，请跳转：[***历史页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/History)
 
 ## 源代码结构
 `UU.html`为主文件。<br>
