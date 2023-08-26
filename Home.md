@@ -40,4 +40,5 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 `display.js`含有刷新页面文本、速度计算、望远镜等方法。<br>
 `il.js`含有刷新默认文本和布局重置等方法。<br>
 `typing.js`含有打字和功能键方法。<br>
-`tasks.js`含有任务文本，具体参见：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Tasks)
+`tasks.js`含有任务文本，具体参见：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUTP_HJ105/wiki/Tasks)<br>
+`lang.js`含有不同语言的文本集合。
