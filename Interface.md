@@ -2,7 +2,7 @@
 用户用浏览器打开主文件后，在视口显示的内容之统称，又称 _页面_ 。<br>
 UUTT的界面布局由`general.css`和`il.js`决定；界面内容由`display.js`决定；界面功能由剩余`JS`文件决定。
 ## 界面剪影
-![UUTT v7.4.0 页面剪影](https://github.com/QuartzQuincy2019/UUTT_HJ105/assets/79129150/05d97c0d-947d-470d-a22a-407ba7a45a36)
+![UUTT v7.9.1 简体中文页面剪影](https://github.com/QuartzQuincy2019/UUETT/assets/79129150/9954791a-dced-4678-83c1-3e987be18a8d)
 ## 界面布局与界面内容
 UUTT的界面总体可分为上、中、下、侧4个区域。<br>
 > 上(menu)：**（头部/顶部）菜单区域**<br>
