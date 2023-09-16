@@ -15,7 +15,7 @@
 如果您想要重新进行本次任务，请按`F1`键。它会清除您输入的所有内容并重新计时。<br>
 当您把所有任务文本中的字符全部输入正确之后，您就**完成本次练习任务**了！此时，页面左下角会弹出相应信息，按`Control`键可以开始下一个任务。
 ### 三、望远镜的使用
-主词条：[**望远镜介绍**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Telescope)<br>
+主词条：[**望远镜介绍**](https://github.com/QuartzQuincy2019/UUETT/wiki/Telescope)<br>
 望远镜虽然是一个辅助模块，但它不能被隐藏。<br>
 当任务文本包含有很多**行**时，整个界面就盛不下任务文本了，这时，输入区域就会被挤到下面去。<br>
 在对照练习的过程中，**只能照着任务文本打字，而看不到自己输入了什么**，这种感觉并不好受。于是，望远镜就诞生了。<br>
@@ -62,6 +62,6 @@ UU英文打字练习器有两大**输入模式**：**任务模式**和**沙盒�
 按`Tab`键可以实现在**沙盒模式**和**任务模式**之间的互相切换。
 ## 结语
 恭喜您！成功入门使用UU英文打字练习器！接下来您可以进行更加高端的操作，比如**进行个性化定制**了！<br>
-[**点我返回Wiki主页**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki)<br>
-“个性化定制”指南（更改设置指南）：[**设置页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Settings)<br>
-任务文本编纂指南：[**任务文本页面**](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Tasks)
+[**点我返回Wiki主页**](https://github.com/QuartzQuincy2019/UUETT/wiki)<br>
+“个性化定制”指南（更改设置指南）：[**设置页面**](https://github.com/QuartzQuincy2019/UUETT/wiki/Settings)<br>
+任务文本编纂指南：[**任务文本页面**](https://github.com/QuartzQuincy2019/UUETT/wiki/Tasks)
