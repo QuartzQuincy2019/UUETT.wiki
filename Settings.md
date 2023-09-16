@@ -32,6 +32,6 @@
 * `__DEFAULT_FONT_TYPING`/`"Consolas, '华文中宋'"`：打字区域显示字体，**强烈建议使用等宽字体，如`Consolas`、`Courier New`、`monospace`等**。
 * `__DEFAULT_FONT_OTHER`/`"'Times New Roman', '华文中宋', '宋体'"`：其他区域显示字体。_“不要使用`Wingding`”_
 ### 功能键（快捷键）设置
-详见：[_**Wiki：功能键页面**_](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/FunctionalKeys#%E5%8A%9F%E8%83%BD%E9%94%AE)
+详见：[_**Wiki：功能键页面**_](https://github.com/QuartzQuincy2019/UUETT/wiki/FunctionalKeys#%E5%8A%9F%E8%83%BD%E9%94%AE)
 ### 文章组设置
-详见：[_**Wiki：文章组使用方法**_](https://github.com/QuartzQuincy2019/UUTT_HJ105/wiki/Tasks#%E4%BA%8C%E6%96%87%E7%AB%A0%E7%BB%84%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+详见：[_**Wiki：文章组使用方法**_](https://github.com/QuartzQuincy2019/UUETT/wiki/Tasks#%E4%BA%8C%E6%96%87%E7%AB%A0%E7%BB%84%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
