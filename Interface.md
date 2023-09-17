@@ -23,7 +23,7 @@ UUTT的界面总体可分为上、中、下、侧4个区域。<br>
 ![v7.11.0 903DBC](https://github.com/QuartzQuincy2019/UUETT/assets/79129150/15a3ae19-49e1-4f76-800e-caea69dd376c)<br>
 - 左：**按键提示区域**：显示按键提示(Key Tip)，当用户完成任务时会显示文字信息。
 - 中：**望远镜区域**：显示[望远镜](https://github.com/QuartzQuincy2019/UUETT/wiki/Telescope)、以及打字进度。
-- 右：**作者区域**：显示作者GitHub的链接和计时器状态（运行中或已停止）。
+- 右：**作者区域**：显示作者GitHub的链接和计时器状态（运行中或已停止）。显示当前皮肤名称。
 ### 侧边区域
 - 左侧：**列表区域**：显示打字记录列表(TRL)，每当用户完成一项任务时，TRL都会添加一条记录。
 - 右侧：**按钮区域**：按钮区域，显示各种按钮。所有的按钮都能用**功能键**替代，按钮区域所陈列的功能并不完全。若要了解所有功能，请移步本仓库Wiki的[功能键页面](https://github.com/QuartzQuincy2019/UUETT/wiki/FunctionalKeys)。
