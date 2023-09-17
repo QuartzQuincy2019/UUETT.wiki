@@ -6,23 +6,24 @@
 ## 一、任务文本撰写规则
 ### 1. 任务文本格式规则
 **`v7.6.0` 之后，任务文本的规定格式遵循JavaScript中的对象声明格式。**<br>
-**1个文章组(*Article Group*)包括1个任务文本组(`articlesArray`)和1个文章组名称(`articleGroupName`)。**<br>
+**`v7.11.0` 之后，每个文章组需要规定其文章组序列号(`articleGroupSequence`)。**<br>
+**1个文章组(*Article Group*)包括1个任务文本组(`articlesArray`)、1个文章组名称(`articleGroupName`)和1个文章组序列号(`articleGroupSequence`)。三者缺一不可。**<br>
 **1个任务文本组(`articlesArray`)包括1个及以上的任务文本(*Task*)。**<br>
-> 节选自`tasks.js`<br>
 > 格式：<br>
-> 一个大括号内表示一个文章组，<br>
-> 每个文章组包括**文章组名**(articleGroupName)和**任务文本数组**(articlesArray)<br>
-> **两者缺一不可**。<br>
+> 一个大括号内表示一个文章组。<br>
 > `var __task_ArticleGroups = [ `<br>
 > ` {`<br>
+> `     articleGroupSequence: 290,`<br>
 > `     articleGroupName:"His words",`<br>
 > `     articlesArray: ["para1", "para2", "para3"]`<br>
 > ` },`<br>
 > ` { `<br>
+> `     articleGroupSequence: 291,`<br>
 > `     articleGroupName:"1980/1/1 News",`<br>
 > `     articlesArray: ["para4", "para5", "para6"]`<br>
 > ` },`<br>
 > ` { `<br>
+> `     articleGroupSequence: 292`,<br>
 > `     articleGroupName:"About Minecraft",`<br>
 > `     articlesArray: ["para7", "para8", "para9"]`<br>
 > ` }]; `
@@ -33,6 +34,7 @@
 > 其中每个大括号 `{}` 是一个文章组。<br>
 > 每一个文章组有：<br>
 > `{`<br>
+> `   articleGroupSequence: Number,`<br>
 > `   articleGroupName: "...",`<br>
 > `   articlesArray: ["...", "...", "...", "..."]`<br>
 > `}`<br>
@@ -80,20 +82,21 @@ _**请务必注意：本功能的实现必将导致任务文本识别过程耗�
 ## 二、文章组功能使用方法
 功能增加时间：2023年8月9日 `v6.2.0` <br>
 功能改进时间：2023年8月13日 `v7.6.0` <br>
-文件`.\js\dv.js`的文章组集（变量类型也是数组）`__ARTICLE_GROUPS`中定义了用户选择加入练习页面的的文章数组。<br>
+文件`.\js\dv.js`的文章组集（变量类型也是数组）`__ARTICLE_GROUPS`中定义了用户选择加入练习的的文章数组。<br>
+程序通过`__ARTICLE_GROUPS`提供的文章组序列号或文章组名从`dv.js`中一一寻找对应的文章组，并对其进行解析。<br>
 文件`dv.js`中的`__DEFAULT_AG_NUMBER`定义了用户选择本次加入抽查练习的文章组在`__ARTICLE_GROUPS`中的**索引**。<br>
 **举个例子**：<br>
 
 > `tasks.js`中有：<br> 
 `var __task_ArticleGroups = `<br>
-`[{articleGroupName: "第一选集", articlesArray: ["para1", "para2", "para3"];},`<br>
-`{articleGroupName: "第二选集", articlesArray: ["para4", "para5", "para6"];},`<br>
-`{articleGroupName: "第三选集", articlesArray: ["para7", "para8", "para9"];}]`<br>
+`[{articleGroupSequence: 1001, articleGroupName: "第一选集", articlesArray: ["para1", "para2", "para3"];},`<br>
+`{articleGroupSequence: 1002, articleGroupName: "第二选集", articlesArray: ["para4", "para5", "para6"];},`<br>
+`{articleGroupSequence: 1003, articleGroupName: "第三选集", articlesArray: ["para7", "para8", "para9"];}]`<br>
 `dv.js`中有：<br>
-`var __ARTICLE_GROUPS = ["第一选集", "第三选集"];`<br>
+`var __ARTICLE_GROUPS = [1001, "第三选集"];`（**文章组序列号和文章组名允许混用**）<br>
 
 ### 1.选定随机模式
-**请特别注意，`__DEFAULT_AG_NUMBER`指向了`__ARTICLE_GROUPS`的数组索引，索引是从`0`开始的。**<br>
+**请特别注意，`__DEFAULT_AG_NUMBER`指向的是`__ARTICLE_GROUPS`的数组索引，索引是从`0`开始的。**<br>
 **所以要想选择`__ARTICLE_GROUPS`中的第`1`个文章组`"第一选集"`，请将`__DEFAULT_AG_NUMBER`的值设置为`0`。**<br>
 **要想选择`__ARTICLE_GROUPS`中的第`2`个文章组`"第三选集"`，请将`__DEFAULT_AG_NUMBER`的值设置为`1`。**<br>
 **以此类推。**<br>
