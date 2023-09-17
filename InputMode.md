@@ -17,7 +17,9 @@
 ## 非沙盒模式（任务模式）
 当处于任务模式时：<br>
 - 若只切换至任务模式而没有刷新任务，请刷新任务（按`Control`键或点击对应按钮），否则页面将显示：
-> Press Control(Ctrl) to launch a new task. 
+> 您现在处于任务模式，但还没有启动任务。<br>
+> 按 Control 键来启动新任务！<br>
+> 打字现在无意义。<br>
 - 刷新任务后，程序将在`.\js\tasks.js`的任务文本数组中随机抽取一个作为任务。*（可能重复抽取）*
 - 若抽取的任务文本较长，可能需要更长的等待时间（但通常小于2秒钟）。
 - 刷新任务后，未输入的字符将用灰色显示，输入正确的字符用绿色显示，输入错误的字符用红色显示。
@@ -25,13 +27,13 @@
 - 当存在未输入字符或输入地错误字符时，页面上部的打字进度会显示`Progress: <number1> / <number2> (<number3>%)`。
 - **用户将全部字符正确地输入后：**
 - - **页面左下角将跳出：**
-> Nice Job!<br>
-You completed your task within <number\> seconds!<br>
-Press Control key to launch a new task!
+> 干得漂亮！<br>
+你用了 <number> 秒的时间完成了这段文本！<br>
+按 Control 键以启动新任务！
 
 此时用户无法继续输入或删除字符，只允许按[**功能键**](https://github.com/QuartzQuincy2019/UUETT/wiki/FunctionalKey)和按钮。
 - - **打字进度将显示：**
-> `Progress: <number1> / <number2> (100%)`
+> 进度： <number1> / <number2> (100%)
 
 其中`number1 == number2`为真。
 - - **计时器停止，速度停止计算。** *（虽然这样做并没有意义，但是用户仍然可以按`F12`或`Alt`或相关按钮来操控计时器）*
