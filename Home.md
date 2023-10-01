@@ -20,9 +20,10 @@ UUTT用`HTML`、`CSS`和`Javascript`语言共同编写。<br>
 - 了解任务文本和添加规则有关内容，请跳转：[***任务文本页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Tasks)
 - 了解输入模式（沙盒模式、任务模式）有关内容，请跳转：[***输入模式界面***](https://github.com/QuartzQuincy2019/UUETT/wiki/InputMode)
 - 了解皮肤系统，请跳转：[***皮肤系统页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Skin)
-- 了解望远镜，请跳转：[***望远镜页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Telescope)
+- 了解`v5.0.0`更新的新功能**望远镜**，请跳转：[***望远镜页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Telescope)
 - 了解用户自定义内容，请跳转：[***设置页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Settings)
 - 了解本仓库历史，请跳转：[***历史页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/History)
+- 了解`v7.12.0`之后的字符转义和纠错原理，请跳转：[***转义原理页面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Escaping)
 
 ## 源代码结构
 `UU.html`为主文件。<br>
