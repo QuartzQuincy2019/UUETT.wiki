@@ -11,16 +11,16 @@
 用户输入的任务文本中可能含有的全角中文字符如`？`、`！`、`。`、`，`、`—`（破折号）、`￥`等，将通过**纠正集**统一映射成为可输入英文半角字符`?`、`!`、`.`、`,`、`-`、`$`等。
 ### 二、替换：利用正则表达式替换转义
 `core.js`中的`getTypingNewArray()`中代码如下：
-> ```javascript
-> restString = restString
->        .replace(/<br \\>|<br>/g, "<br>")
->        .replace(/&#62;|&gt;|((?<!<br)(?<!<br \\)>)/g, "&gt;")
->        .replace(/&#60;|&lt;|(<(?!br>)(?!br \\>))/g, "&lt;")
->        .replace(/&#160;|&nbsp;| /g, "&nbsp;")
->        .replace(/&#34;|&quot;|\"/g, "&quot;")
->        .replace(/&#39;|&apos;|'|\'/g, "&apos;")
->        .replace(/&#38;|&amp;|(&(?!\w)(?!#\d))/g, "&amp;")
-> ```
+```javascript
+restString = restString
+       .replace(/<br \\>|<br>/g, "<br>")
+       .replace(/&#62;|&gt;|((?<!<br)(?<!<br \\)>)/g, "&gt;")
+       .replace(/&#60;|&lt;|(<(?!br>)(?!br \\>))/g, "&lt;")
+       .replace(/&#160;|&nbsp;| /g, "&nbsp;")
+       .replace(/&#34;|&quot;|\"/g, "&quot;")
+       .replace(/&#39;|&apos;|'|\'/g, "&apos;")
+       .replace(/&#38;|&amp;|(&(?!\w)(?!#\d))/g, "&amp;")
+```
 
 以上代码将纠正集作用之后的任务文本进行了如下的替换操作：<br>
 * 所有的`<br \\>`和`<br>`替换为`<br>`
