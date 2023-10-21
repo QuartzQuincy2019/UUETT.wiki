@@ -14,37 +14,37 @@
 **1个文章组(*Article Group*)包括1个任务文本组(`articlesArray`)、1个文章组名称(`articleGroupName`)和1个文章组序列号(`articleGroupSequence`)。三者缺一不可。**<br>
 **1个任务文本组(`articlesArray`)包括1个及以上的任务文本(*Task*)。**<br>
 #### 具体格式
-> 一个大括号内表示一个文章组。<br>
-> ```javascript
-> var __task_ArticleGroups = [ 
->   {
->       articleGroupSequence: 290,
->       articleGroupName:"His words",
->       articlesArray: ["para1", "para2", "para3"]
->   },
->   { 
->       articleGroupSequence: 291,
->       articleGroupName:"1980/1/1 News",
->       articlesArray: ["para4", "para5", "para6"]
->   },
->   { 
->       articleGroupSequence: 292,
->       articleGroupName:"About Minecraft",
->       articlesArray: ["para7", "para8", "para9"]
->   }]; 
-> ```
+一个大括号内表示一个文章组。<br>
+```javascript
+var __task_ArticleGroups = [ 
+  {
+      articleGroupSequence: 290,
+      articleGroupName:"His words",
+      articlesArray: ["para1", "para2", "para3"]
+  },
+  { 
+      articleGroupSequence: 291,
+      articleGroupName:"1980/1/1 News",
+      articlesArray: ["para4", "para5", "para6"]
+  },
+  { 
+      articleGroupSequence: 292,
+      articleGroupName:"About Minecraft",
+      articlesArray: ["para7", "para8", "para9"]
+  }]; 
+```
 #### 总体格式
-> `var __task_ArticleGroups = [{...}, {...}, {...}, ... , {...}];`<br>
-> 其中每个大括号 `{}` 是一个文章组。<br>
-> 每一个文章组有：<br>
-> ```javascript
->  {
->     articleGroupSequence: Number,
->     articleGroupName: "...",
->     articlesArray: ["...", "...", "...", "..."]
->  }
-> ```
-> 要求：**`articleGroupName`和`articlesArray`中的元素的值类型都是 *字符串*(String) ，必须用双引号`""`将值括起！**
+`var __task_ArticleGroups = [{...}, {...}, {...}, ... , {...}];`<br>
+其中每个大括号 `{}` 是一个文章组。<br>
+每一个文章组有：<br>
+```javascript
+ {
+    articleGroupSequence: Number,
+    articleGroupName: "...",
+    articlesArray: ["...", "...", "...", "..."]
+ }
+```
+要求：**`articleGroupName`和`articlesArray`中的元素的值类型都是 *字符串*(String) ，必须用双引号`""`将值括起！**
 
 
 ***
@@ -63,7 +63,7 @@ restString = restString
        .replace(/&#39;|&apos;|'|\'/g, "&apos;")
        .replace(/&#38;|&amp;|(&(?!\w)(?!#\d))/g, "&amp;")
 ```
-`database.js`中所有的与转义相关的映射都围绕以上代码进行编写。<br>
+`database.js`中所有的与转义相关的映射都围绕以上代码进行编写。对于每行代码的解析，详细参考[***转义原理界面***](https://github.com/QuartzQuincy2019/UUETT/wiki/Escaping)。<br>
 #### 常用转义规则
 1. 若要在一段任务文本内输入换行符（即`Enter`键），请在相应位置用**整体**`<br>`或`<br \\>`替代，**必须**。
 1. 若要在一段任务文本内输入`"`（双引号）字符，请在相应位置用**整体**`\"`代替，**必须**。
@@ -116,15 +116,15 @@ _**请务必注意：本功能的实现必将导致任务文本识别过程耗�
 文件`dv.js`中的`__DEFAULT_AG_NUMBER`定义了用户选择本次加入抽查练习的文章组在`__ARTICLE_GROUPS`中的**索引**。<br>
 **举个例子**：<br>
 
-> `tasks.js`中有：<br> 
-> ```javascript
-> var __task_ArticleGroups = 
-> [{articleGroupSequence: 1001, articleGroupName: "第一选集", articlesArray: ["para1", "para2", "para3"];},
-> {articleGroupSequence: 1002, articleGroupName: "第二选集", articlesArray: ["para4", "para5", "para6"];},
-> {articleGroupSequence: 1003, articleGroupName: "第三选集", articlesArray: ["para7", "para8", "para9"];}]
-> ```
-> `dv.js`中有：<br>
-> `var __ARTICLE_GROUPS = [1001, "第三选集"];`（**文章组序列号和文章组名允许混用**）<br>
+`tasks.js`中有：<br> 
+```javascript
+var __task_ArticleGroups = 
+[{articleGroupSequence: 1001, articleGroupName: "第一选集", articlesArray: ["para1", "para2", "para3"];},
+{articleGroupSequence: 1002, articleGroupName: "第二选集", articlesArray: ["para4", "para5", "para6"];},
+{articleGroupSequence: 1003, articleGroupName: "第三选集", articlesArray: ["para7", "para8", "para9"];}]
+```
+`dv.js`中有：<br>
+`var __ARTICLE_GROUPS = [1001, "第三选集"];`（**文章组序列号和文章组名允许混用**）<br>
 
 ### 1.选定随机模式
 **请特别注意，`__DEFAULT_AG_NUMBER`指向的是`__ARTICLE_GROUPS`的数组索引，索引是从`0`开始的。**<br>
